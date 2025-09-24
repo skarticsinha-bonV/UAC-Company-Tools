@@ -1,0 +1,44 @@
+# --- Configuration ---
+$TaskPath = "\"                   # Root folder in Task Scheduler
+$TaskName = "runElevated"
+$LogFile = "C:\companyTools\task_permissions_log.txt"
+
+function Write-Log {
+    param([string]$Message)
+    $timestamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    $logEntry = "[$timestamp] $Message"
+    Add-Content -Path $LogFile -Value $logEntry
+    Write-Host $logEntry
+}
+
+# --- Main Logic ---
+Write-Log "--------------------------------------------------"
+Write-Log "Checking permissions for task: '$TaskPath$TaskName'"
+
+try {
+    $Scheduler = New-Object -ComObject "Schedule.Service"
+    $Scheduler.Connect()
+    $GetTask = $Scheduler.GetFolder($TaskPath).GetTask($TaskName)
+    Write-Log "Task '$TaskName' found."
+
+    $GetSecurityDescriptor = $GetTask.GetSecurityDescriptor(0xF)
+
+    if ($GetSecurityDescriptor -notmatch 'A;;0x1200a9;;;AU') {
+        Write-Log "Authenticated Users lack necessary permissions. Applying fix."
+
+        # Append permission for Authenticated Users to have Read + Execute
+        $UpdatedSecurityDescriptor = $GetSecurityDescriptor + '(A;;GRGX;;;AU)'
+
+        # Apply updated security descriptor
+        $GetTask.SetSecurityDescriptor($UpdatedSecurityDescriptor, 0)
+
+        Write-Log "Permissions updated: Authenticated Users granted Read + Execute."
+    } else {
+        Write-Log "Permissions already correct. No changes needed."
+    }
+
+} catch {
+    Write-Log "ERROR: $($_.Exception.Message)"
+}
+
+Write-Log "Script completed."

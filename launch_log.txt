@@ -1,0 +1,130 @@
+-NoProfile -ExecutionPolicy Bypass -File "C:\companyTools\elevatedScript.ps1"
+schtasks /run /TN "Script Elevator"
+schtasks /run /tn "runElevated"
+
+[2025-07-09 13:54:59] [TASK] Scheduled task 'elevatedScript.ps1' started.
+[2025-07-09 13:54:59] [TASK] Read application path from 'C:\companyTools\path.txt': 'C:\Users\S Kartic\Downloads\MissionPlanner-latest.msi'
+[2025-07-09 13:54:59] [TASK] Cleaned up temporary file 'C:\companyTools\path.txt'.
+[2025-07-09 13:54:59] [TASK] Attempting to launch application: 'C:\Users\S Kartic\Downloads\MissionPlanner-latest.msi'
+[2025-07-09 13:55:01] [TASK] Successfully launched 'C:\Users\S Kartic\Downloads\MissionPlanner-latest.msi'. Process ID: 3456
+[2025-07-09 13:55:01] [TASK] Scheduled task finished.
+[2025-07-14 20:13:01] [TASK] Scheduled task 'elevatedScript.ps1' started.
+[2025-07-14 20:13:01] [TASK] ERROR: Temporary path file 'C:\companyTools\path.txt' not found. Cannot determine application to launch. Exiting.
+[2025-07-14 20:15:42] --------------------------------------------------
+[2025-07-14 20:15:42] Script started for file: 'C:\Users\bv-it\Downloads\MissionPlanner-latest.msi'
+[2025-07-14 20:15:42] Checking installer name: 'MissionPlanner-latest.msi'
+[2025-07-14 20:15:42] Match found for pattern: 'MissionPlanner'
+[2025-07-14 20:15:42] INFO: 'MissionPlanner-latest.msi' is whitelisted. Preparing to launch via scheduled task.
+[2025-07-14 20:15:42] INFO: Saved 'C:\Users\bv-it\Downloads\MissionPlanner-latest.msi' to temporary file 'C:\companyTools\path.txt'.
+[2025-07-14 20:15:42] INFO: Attempting to trigger scheduled task 'Run Elevated Script' via COM object.
+[2025-07-14 20:15:42] ERROR: Failed to trigger scheduled task 'Run Elevated Script' via COM object. Error: The system cannot find the file specified. (Exception from HRESULT: 0x80070002)
+[2025-07-14 20:15:42] Common reasons: Task name mismatch, task not created, or COM permissions issue.
+
+
+
+
+
+
+[2025-07-15 11:17:53] --------------------------------------------------
+[2025-07-15 11:17:53] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 11:17:53] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 11:17:53] INFO: 'MissionPlanner-latest.msi' is whitelisted. Preparing scheduled task.
+[2025-07-15 11:17:53] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-15 11:17:53] ERROR: Cannot trigger scheduled task. The system cannot find the file specified. (Exception from HRESULT: 0x80070002)
+[2025-07-15 11:25:21] --------------------------------------------------
+[2025-07-15 11:25:21] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 11:25:21] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 11:25:21] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-15 11:25:21] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-15 11:25:21] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-15 11:25:21] ERROR: Failed to trigger task 'runElevated'. Details: ERROR: Access is denied. System.Management.Automation.RemoteException
+[2025-07-15 15:59:40] --------------------------------------------------
+[2025-07-15 15:59:40] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 15:59:40] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 15:59:40] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-15 15:59:40] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-15 15:59:40] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-15 15:59:40] ERROR: Failed to trigger task 'runElevated'. Details: ERROR: Access is denied. System.Management.Automation.RemoteException
+[2025-07-15 19:48:41] --------------------------------------------------
+[2025-07-15 19:48:41] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:48:41] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 19:48:41] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-15 19:48:41] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-15 19:48:41] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-15 19:48:41] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-15 19:48:41] Script completed successfully.
+[2025-07-15 19:48:42] [TASK] Scheduled task started.
+[2025-07-15 19:48:42] [TASK] Read launch path: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:48:42] [TASK] Deleted temp file.
+[2025-07-15 19:48:42] [TASK] Launching: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:49:16] [TASK] Process exited. Exit code: 0
+[2025-07-15 19:49:16] [TASK] Scheduled task completed.
+[2025-07-15 19:49:25] --------------------------------------------------
+[2025-07-15 19:49:25] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:49:25] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 19:49:25] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-15 19:49:25] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-15 19:49:25] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-15 19:49:25] Script completed successfully.
+[2025-07-15 19:49:25] [TASK] Scheduled task started.
+[2025-07-15 19:49:25] [TASK] Read launch path: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:49:25] [TASK] Deleted temp file.
+[2025-07-15 19:49:25] [TASK] Launching: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:50:21] [TASK] Process exited. Exit code: 1602
+[2025-07-15 19:50:21] [TASK] Scheduled task completed.
+[2025-07-15 19:51:51] --------------------------------------------------
+[2025-07-15 19:51:51] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:51:51] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-15 19:51:52] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-15 19:51:52] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-15 19:51:52] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-15 19:51:52] Script completed successfully.
+[2025-07-15 19:51:52] [TASK] Scheduled task started.
+[2025-07-15 19:51:52] [TASK] Read launch path: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-15 19:51:52] [TASK] Deleted temp file.
+[2025-07-15 19:51:52] [TASK] Launching: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 14:18:11] --------------------------------------------------
+[2025-07-16 14:18:11] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 14:18:11] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-16 14:18:11] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-16 14:18:11] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-16 14:18:11] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-16 14:18:12] Script completed successfully.
+[2025-07-16 14:20:00] --------------------------------------------------
+[2025-07-16 14:20:00] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 14:20:00] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-16 14:20:00] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-16 14:20:00] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-16 14:20:00] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-16 14:20:00] Script completed successfully.
+[2025-07-16 14:21:22] --------------------------------------------------
+[2025-07-16 14:21:22] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 14:21:22] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-16 14:21:22] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-16 14:21:22] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-16 14:21:22] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-16 14:21:22] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-16 14:21:22] Script completed successfully.
+[2025-07-16 17:52:50] --------------------------------------------------
+[2025-07-16 17:52:50] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 17:52:50] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-16 17:52:50] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-16 17:52:50] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-16 17:52:50] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-16 17:52:50] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-16 17:52:50] Script completed successfully.
+[2025-07-16 18:13:36] --------------------------------------------------
+[2025-07-16 18:13:36] Script started for file: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 18:13:36] Checking installer: 'MissionPlanner-latest.msi'
+[2025-07-16 18:13:36] INFO: 'MissionPlanner-latest.msi' is whitelisted.
+[2025-07-16 18:13:36] Saved path to 'C:\companyTools\path.txt'.
+[2025-07-16 18:13:36] INFO: Attempting to trigger task 'runElevated' using schtasks.exe.
+[2025-07-16 18:13:36] SUCCESS: Task 'runElevated' triggered successfully.
+[2025-07-16 18:13:36] Script completed successfully.
+[2025-07-16 18:36:25] [TASK] Scheduled task started.
+[2025-07-16 18:36:26] [TASK] Read launch path: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 18:36:26] [TASK] Deleted temp file.
+[2025-07-16 18:36:26] [TASK] Launching: 'C:\companyTools\MissionPlanner-latest.msi'
+[2025-07-16 18:36:26] [TASK] Detected MSI installer. Using silent installation via msiexec.
+[2025-07-16 18:36:30] [TASK] MSI installer exited with code: 1618
+[2025-07-16 18:36:30] [TASK] Scheduled task completed.

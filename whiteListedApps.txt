@@ -1,0 +1,4 @@
+*\Mission Planner\*
+*\QGroundControl\*
+*\MissionPlanner\*
+MissionPlanner
